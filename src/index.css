@@ -1,0 +1,18 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #172f40;
+  background: radial-gradient(#d6dfe5 0.8px, transparent 1px) 0 0 / 20px 20px #f1f5f7;
+}
+
+#root {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  padding: 16px;
+}
