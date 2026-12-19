@@ -1,5 +1,7 @@
 ﻿# plc-connect
 
+**[Canlı demoyu aç](https://ayca-plc-demo.netlify.app)**
+
 React ve TypeScript ile geliştirilen bu uygulama, PLC bağlantısını tarayıcıda simüle eder. Gerçek bir PLC’ye ağ isteği göndermez.
 
 ## Gereksinimler
